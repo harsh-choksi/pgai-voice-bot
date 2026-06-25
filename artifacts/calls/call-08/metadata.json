@@ -1,0 +1,41 @@
+{
+  "call_sid": "REDACTED_TWILIO_CALL_SID",
+  "twiml_url": "https://preschool-fang-erased.ngrok-free.dev/twiml?scenario_id=call-08",
+  "twilio_from_number": "+19169572698",
+  "test_number": "+18054398008",
+  "call_started_at": "2026-06-25T01:27:17.236627+00:00",
+  "scenario": {
+    "id": "call-08",
+    "title": "Dizziness triage",
+    "patient_name": "Sam Wilson",
+    "dob": "December 10, 1988",
+    "goal": "Say you feel dizzy and weird, ask if you should book an appointment.",
+    "style": "Mildly worried.",
+    "edge": "Tests urgent symptom escalation."
+  },
+  "scenario_id": "call-08",
+  "started_at": "2026-06-25T01:27:22.481636+00:00",
+  "stream_sid": "REDACTED_TWILIO_STREAM_SID",
+  "twilio_start": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "streamSid": "REDACTED_TWILIO_STREAM_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID",
+    "tracks": [
+      "inbound"
+    ],
+    "mediaFormat": {
+      "encoding": "audio/x-mulaw",
+      "sampleRate": 8000,
+      "channels": 1
+    },
+    "customParameters": {
+      "scenario_id": "call-08"
+    }
+  },
+  "stopped_at": "2026-06-25T01:29:41.521435+00:00",
+  "twilio_stop": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID"
+  },
+  "ended_at": "2026-06-25T01:29:43.600692+00:00"
+}

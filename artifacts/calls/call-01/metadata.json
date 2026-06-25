@@ -1,0 +1,41 @@
+{
+  "call_sid": "REDACTED_TWILIO_CALL_SID",
+  "twiml_url": "https://preschool-fang-erased.ngrok-free.dev/twiml?scenario_id=call-01",
+  "twilio_from_number": "+19169572698",
+  "test_number": "+18054398008",
+  "call_started_at": "2026-06-25T02:19:18.656941+00:00",
+  "scenario": {
+    "id": "call-01",
+    "title": "New patient annual physical",
+    "patient_name": "Alex Morgan",
+    "dob": "March 14, 1998",
+    "goal": "Schedule a new patient annual physical for next week.",
+    "style": "Polite, normal, cooperative.",
+    "edge": "Basic scheduling flow."
+  },
+  "scenario_id": "call-01",
+  "started_at": "2026-06-25T02:19:23.546042+00:00",
+  "stream_sid": "REDACTED_TWILIO_STREAM_SID",
+  "twilio_start": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "streamSid": "REDACTED_TWILIO_STREAM_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID",
+    "tracks": [
+      "inbound"
+    ],
+    "mediaFormat": {
+      "encoding": "audio/x-mulaw",
+      "sampleRate": 8000,
+      "channels": 1
+    },
+    "customParameters": {
+      "scenario_id": "call-01"
+    }
+  },
+  "stopped_at": "2026-06-25T02:22:10.503717+00:00",
+  "twilio_stop": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID"
+  },
+  "ended_at": "2026-06-25T02:22:12.568690+00:00"
+}

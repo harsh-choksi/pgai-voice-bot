@@ -1,0 +1,17 @@
+PG AI AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+PG AI AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Alex?
+PATIENT BOT: No, this is Taylor Kim.
+PG AI AGENT: Are you calling for yourself today, or for someone else?
+PATIENT BOT: I’m calling for myself. I have an appointment Tuesday at 2 PM, and I need to move it to Friday afternoon.
+PG AI AGENT: Please provide your date of birth.
+PATIENT BOT: Okay, here it is.
+PATIENT BOT: November 2, 1979.
+PG AI AGENT: Just to confirm, I have your name as Taylor Kim and your date of birth as November 2, 1979. Is that correct? If so, please spell your first and last name for me.
+PATIENT BOT: Yes, that’s correct. Taylor Kim. Taylor is T-A-Y-L-O-R, and Kim is K-I-M.
+PG AI AGENT: Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know and we'll confirm your name and date of birth again.
+PG AI AGENT: I have your phone number as 916-957-2698 and your date of birth as November 2, 1979. Is that correct?
+PATIENT BOT: I’m not sure about the phone number, but the birthdate is correct.
+PG AI AGENT: I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I connect you to our patient support team. Connecting you to a representative. Please wait.
+PATIENT BOT: Yes, please.
+PG AI AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+PATIENT BOT: Okay, thank you. Goodbye.

@@ -1,0 +1,18 @@
+PG AI AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+PG AI AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI.
+PG AI AGENT: Am I speaking with Alex?
+PATIENT BOT: Hi, no, this is Morgan Lee. I’m so sorry, but I need to cancel my appointment for tomorrow. Could you tell me if there’s a cancellation fee?
+PG AI AGENT: Can you please provide the full name and date of birth of the patient with the appointment?
+PATIENT BOT: Morgan Lee, and my date of birth is January 22, 1991.
+PG AI AGENT: Just to confirm, I have your name as Morgan Lee and your date of birth as January 22, 1991. Is that correct?
+PG AI AGENT: If so, please spell your first and last name for me.
+PATIENT BOT: Yes, that’s correct. My first name is spelled M-O-R-G-A-N, and my last name is L-E-E.
+PG AI AGENT: Would you like me to look up your record using the phone number you have on file with us? If so, please tell me that number.
+PG AI AGENT: If you're not sure, just confirm your full name and date of birth for me one more time.
+PATIENT BOT: I’m not sure which number you have on file. My name is Morgan Lee, and my date of birth is January 22, 1991. I’m sorry again, but I do need to cancel tomorrow’s appointment, and I was wondering if there’s a cancellation fee.
+PG AI AGENT: I can't cancel the appointment right now, but I'll connect you to our patient support team so they can help.
+PG AI AGENT: Please stay on the line. Connecting you to a representative.
+PG AI AGENT: Please wait.
+PATIENT BOT: Yes, please.
+PG AI AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+PATIENT BOT: Oh, okay. Thanks anyway. Goodbye.

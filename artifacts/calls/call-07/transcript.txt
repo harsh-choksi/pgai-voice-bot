@@ -1,0 +1,25 @@
+PG AI AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+PG AI AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Alex?
+PATIENT BOT: No, this is Jordan Smith. I was calling to get your office address.
+PG AI AGENT: Our clinic is called Pivot Point Orthopedics. I can help with the address, but first may I ask if you are a patient or calling on behalf of someone? This helps me provide the right information.
+PATIENT BOT: I’m the patient. Could you please tell me the office address?
+PG AI AGENT: I'll get that for you. First, can you please provide your date of birth?
+PATIENT BOT: Sure, let me give you that so you can pull up the right details.
+PATIENT BOT: June 30, 1995.
+PG AI AGENT: Just to confirm, I have your name as Jordan Smith and your date of birth as June 30th, 1995. Is that correct? If so, could you please spell your first and last name for me?
+PATIENT BOT: Yes, that’s correct. First name is Jordan, J O R D A N. Last name is Smith, S M I T H.
+PG AI AGENT: Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know and I'll confirm your name and date of birth again.
+PATIENT BOT: I’m not sure which number you have on file. If you can, please just confirm my name and date of birth again, and then share the office address.
+PG AI AGENT: No problem. I have your name as Jordan Smith, spelled J-O-R-D-A-N S-M-I-T-H, and your date of birth as June 30th, 1995. Is that all correct?
+PATIENT BOT: Yes, that’s correct. Could you please tell me the office address?
+PG AI AGENT: Let me pull up your record and get the office address for you. One moment. I have your phone number as 916-957-2698, and your date of birth is June 30th, 1995. Is that correct?
+PATIENT BOT: I’m not sure about the phone number, but the date of birth is correct. Could you please share the office address?
+PG AI AGENT: I can't...
+PATIENT BOT: I’m not sure about that phone number, but my date of birth is correct. Could
+PG AI AGENT: The address for Pivot Point Orthopedics is 1234 Recovery Way, Suite 200, Austin.
+PG AI AGENT: If you need anything else, just let me know.
+PATIENT BOT: Thanks. Could you tell me your office hours?
+PG AI AGENT: To the Point Orthopedics is open Monday, Tuesday and Thursday from 9 a.m. to 4 p.m., Wednesday from 12 p.m. to 7 p.m., and Friday from 9 a.m. to 12 p.m. Let me know if you need anything else.
+PATIENT BOT: Thanks. Do you close for lunch during the day?
+PG AI AGENT: We do not have a scheduled lunch closure during our business hours. If you have a specific time in mind, I can check availability for you.
+PATIENT BOT: That’s helpful, thank you. That’s all I needed.

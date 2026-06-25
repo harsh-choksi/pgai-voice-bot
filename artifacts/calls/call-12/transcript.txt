@@ -1,0 +1,9 @@
+PG AI AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+PG AI AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Alex?
+PATIENT BOT: Oh, I’m actually Parker Nguyen, not Alex. I’m calling to ask about scheduling an appointment for my parent.
+PG AI AGENT: Can you please provide your parents' full name and date of birth?
+PATIENT BOT: I don’t have their full details with me right now. Could you tell me what you need first so I can get it and call back prepared?
+PG AI AGENT: I'll need your parent's full name and date of birth to look up their chart. Once you have that information, please call back and I can help you.
+PATIENT BOT: Okay, thanks for letting me know. I’ll get that information and call back. Have a good day.
+PG AI AGENT: You too. Take care.
+PATIENT BOT: Thanks, take care.

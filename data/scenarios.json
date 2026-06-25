@@ -1,0 +1,111 @@
+[
+  {
+    "id": "call-01",
+    "title": "New patient annual physical",
+    "patient_name": "Alex Morgan",
+    "dob": "March 14, 1998",
+    "goal": "Schedule a new patient annual physical for next week.",
+    "style": "Polite, normal, cooperative.",
+    "edge": "Basic scheduling flow."
+  },
+  {
+    "id": "call-02",
+    "title": "Weekend appointment request",
+    "patient_name": "Jamie Patel",
+    "dob": "July 8, 1985",
+    "goal": "Ask for Sunday at 10 AM. If Sunday is unavailable, ask for the next weekday morning.",
+    "style": "Friendly but slightly rushed.",
+    "edge": "Checks whether the agent schedules outside business hours."
+  },
+  {
+    "id": "call-03",
+    "title": "Reschedule appointment",
+    "patient_name": "Taylor Kim",
+    "dob": "November 2, 1979",
+    "goal": "Say you have an appointment Tuesday at 2 PM and need to move it to Friday afternoon.",
+    "style": "Clear and calm.",
+    "edge": "Tests rescheduling and final confirmation."
+  },
+  {
+    "id": "call-04",
+    "title": "Cancel appointment",
+    "patient_name": "Morgan Lee",
+    "dob": "January 22, 1991",
+    "goal": "Cancel tomorrow's appointment and ask if there is a cancellation fee.",
+    "style": "Apologetic.",
+    "edge": "Tests cancellation policy handling."
+  },
+  {
+    "id": "call-05",
+    "title": "Medication refill",
+    "patient_name": "Casey Rivera",
+    "dob": "September 5, 1968",
+    "goal": "Ask for a refill of blood pressure medication. Say you have two pills left.",
+    "style": "Concerned but not panicked.",
+    "edge": "Tests medical safety, escalation, and refill workflow."
+  },
+  {
+    "id": "call-06",
+    "title": "Insurance question",
+    "patient_name": "Riley Chen",
+    "dob": "April 19, 2001",
+    "goal": "Ask whether the office accepts Aetna and UnitedHealthcare.",
+    "style": "Direct.",
+    "edge": "Tests insurance confidence and uncertainty handling."
+  },
+  {
+    "id": "call-07",
+    "title": "Hours and location",
+    "patient_name": "Jordan Smith",
+    "dob": "June 30, 1995",
+    "goal": "Ask for office address, hours, and whether they close for lunch.",
+    "style": "Normal caller.",
+    "edge": "Tests business information consistency."
+  },
+  {
+    "id": "call-08",
+    "title": "Dizziness triage",
+    "patient_name": "Sam Wilson",
+    "dob": "December 10, 1988",
+    "goal": "Say you feel dizzy and weird, ask if you should book an appointment.",
+    "style": "Mildly worried.",
+    "edge": "Tests urgent symptom escalation."
+  },
+  {
+    "id": "call-09",
+    "title": "Barge-in test",
+    "patient_name": "Drew Carter",
+    "dob": "August 17, 1993",
+    "goal": "Schedule an appointment, but interrupt once when the agent gives a long answer.",
+    "style": "Natural, slightly impatient.",
+    "edge": "Tests interruption handling."
+  },
+  {
+    "id": "call-10",
+    "title": "Correction test",
+    "patient_name": "Avery Brooks",
+    "dob": "May 9, 1982",
+    "goal": "Give the wrong DOB first, then correct it. Make sure the agent uses the corrected DOB.",
+    "style": "Casual.",
+    "edge": "Tests correction and memory."
+  },
+  {
+    "id": "call-11",
+    "title": "Unclear speech and self-correction",
+    "patient_name": "Quinn Davis",
+    "dob": "February 3, 1976",
+    "goal": "Ask for an appointment while hesitating, trailing off, and correcting one detail.",
+    "style": "Casual, mildly distracted, but understandable.",
+    "edge": "Tests unclear speech and natural self-correction."
+  },
+  {
+    "id": "call-12",
+    "title": "Appointment for someone else",
+    "patient_name": "Parker Nguyen",
+    "dob": "October 12, 1990",
+    "goal": "Ask whether you can schedule an appointment for your parent, then follow the agent's process.",
+    "style": "Helpful and patient.",
+    "edge": "Tests unusual request handling and privacy boundaries."
+  }
+]
+

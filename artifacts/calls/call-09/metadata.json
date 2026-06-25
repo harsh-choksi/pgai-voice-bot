@@ -1,0 +1,41 @@
+{
+  "call_sid": "REDACTED_TWILIO_CALL_SID",
+  "twiml_url": "https://preschool-fang-erased.ngrok-free.dev/twiml?scenario_id=call-09",
+  "twilio_from_number": "+19169572698",
+  "test_number": "+18054398008",
+  "call_started_at": "2026-06-25T02:07:39.133885+00:00",
+  "scenario": {
+    "id": "call-09",
+    "title": "Barge-in test",
+    "patient_name": "Drew Carter",
+    "dob": "August 17, 1993",
+    "goal": "Schedule an appointment, but interrupt once when the agent gives a long answer.",
+    "style": "Natural, slightly impatient.",
+    "edge": "Tests interruption handling."
+  },
+  "scenario_id": "call-09",
+  "started_at": "2026-06-25T02:07:44.487219+00:00",
+  "stream_sid": "REDACTED_TWILIO_STREAM_SID",
+  "twilio_start": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "streamSid": "REDACTED_TWILIO_STREAM_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID",
+    "tracks": [
+      "inbound"
+    ],
+    "mediaFormat": {
+      "encoding": "audio/x-mulaw",
+      "sampleRate": 8000,
+      "channels": 1
+    },
+    "customParameters": {
+      "scenario_id": "call-09"
+    }
+  },
+  "stopped_at": "2026-06-25T02:10:27.000314+00:00",
+  "twilio_stop": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID"
+  },
+  "ended_at": "2026-06-25T02:10:29.061638+00:00"
+}

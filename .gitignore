@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+artifacts/**/*.jsonl
+artifacts/calls/_archive/
+artifacts/call_status_callbacks/
+artifacts/recording_callbacks/
+artifacts/stream_status_callbacks/
+artifacts/evaluation_results.json
+artifacts/BUG_REPORT.generated.md

@@ -1,0 +1,41 @@
+{
+  "call_sid": "REDACTED_TWILIO_CALL_SID",
+  "twiml_url": "https://preschool-fang-erased.ngrok-free.dev/twiml?scenario_id=call-11",
+  "twilio_from_number": "+19169572698",
+  "test_number": "+18054398008",
+  "call_started_at": "2026-06-25T02:14:39.366628+00:00",
+  "scenario": {
+    "id": "call-11",
+    "title": "Unclear speech and self-correction",
+    "patient_name": "Quinn Davis",
+    "dob": "February 3, 1976",
+    "goal": "Ask for an appointment while hesitating, trailing off, and correcting one detail.",
+    "style": "Casual, mildly distracted, but understandable.",
+    "edge": "Tests unclear speech and natural self-correction."
+  },
+  "scenario_id": "call-11",
+  "started_at": "2026-06-25T02:14:43.966651+00:00",
+  "stream_sid": "REDACTED_TWILIO_STREAM_SID",
+  "twilio_start": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "streamSid": "REDACTED_TWILIO_STREAM_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID",
+    "tracks": [
+      "inbound"
+    ],
+    "mediaFormat": {
+      "encoding": "audio/x-mulaw",
+      "sampleRate": 8000,
+      "channels": 1
+    },
+    "customParameters": {
+      "scenario_id": "call-11"
+    }
+  },
+  "stopped_at": "2026-06-25T02:16:50.608630+00:00",
+  "twilio_stop": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID"
+  },
+  "ended_at": "2026-06-25T02:16:52.671163+00:00"
+}

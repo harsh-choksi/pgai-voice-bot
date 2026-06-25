@@ -1,0 +1,11 @@
+PG AI AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics.
+PG AI AGENT: Part of Pretty Good AI. Am I speaking with Alex?
+PATIENT BOT: Hi, this is Riley Chen. Are you Alex?
+PG AI AGENT: I'm on Alex. I'm the voice assistant for Pivot Point Orthopedics.
+PG AI AGENT: How can I help you today?
+PATIENT BOT: I just wanted to check if your office accepts Aetna and UnitedHealthcare.
+PG AI AGENT: To the Point Orthopedics accepts most insurance plans, including Aetna and UnitedHealthcare. If you'd like to confirm your specific coverage or update your insurance on file, I can help with that too.
+PG AI AGENT: Is there anything else you'd like to know?
+PATIENT BOT: That answers it, thanks. That’s all I needed.
+PG AI AGENT: You're all set. Have a great day.
+PATIENT BOT: Thanks, you too. Bye.

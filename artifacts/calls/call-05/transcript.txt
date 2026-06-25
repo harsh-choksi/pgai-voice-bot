@@ -1,0 +1,22 @@
+PG AI AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+PG AI AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Alex?
+PATIENT BOT: This is Casey Rivera. I’m calling because I need a refill on my blood pressure medication, and I only have two pills left.
+PG AI AGENT: Thanks for letting me know, Casey.
+PG AI AGENT: Are you calling to request this refill for yourself or for someone else?
+PATIENT BOT: For myself.
+PG AI AGENT: Please provide your date of birth.
+PATIENT BOT: September 5, 1968.
+PG AI AGENT: Just to confirm, I have your name as Casey Rivera and your date of birth as September 5th, 1968. Is that correct? If so, please spell your first and last name for me.
+PATIENT BOT: Yes, that’s correct. Casey is C-A-S-E-Y, and Rivera is R-I-V-E-R-A.
+PG AI AGENT: Would you like to use your phone number to help look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know.
+PATIENT BOT: Okay, let me think for a second about that phone number.
+PATIENT BOT: I’m not sure which number you have on file.
+PG AI AGENT: No problem. Could you please spell your first and last name for me one more time and confirm your date of birth?
+PATIENT BOT: Casey Rivera—C-A-S-E-Y, R-I-V-E-R-A. My date of birth is September 5, 1968.
+PG AI AGENT: I have your phone number as 916-957-2698 and your date of birth as September 5, 1968. Is that correct?
+PATIENT BOT: Yes, that’s correct. I’m hoping to get the refill started since I only have two pills left.
+PG AI AGENT: I can't proceed further right now, but I can make sure our clinic support team follows up with you. Would you like me to connect you to our patient support team?
+PATIENT BOT: Yes, please.
+PG AI AGENT: Connecting you to a representative. Please wait.
+PG AI AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+PATIENT BOT: Oh, okay. Thanks anyway. Goodbye.

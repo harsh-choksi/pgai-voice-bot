@@ -1,0 +1,22 @@
+PG AI AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+PG AI AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI.
+PG AI AGENT: Am I speaking with Alex?
+PATIENT BOT: Hi, no, this is Jamie Patel. I’m calling to see if I can get an appointment, hopefully Sunday around 10 AM.
+PG AI AGENT: Thanks for letting me know, Jamie. Are you calling to schedule this appointment for yourself or for someone else?
+PATIENT BOT: For myself. I’m just hoping to grab that Sunday 10 AM slot if it’s available.
+PG AI AGENT: Please provide your date of birth.
+PATIENT BOT: Sure, let me share that with you.
+PATIENT BOT: July 8, 1985.
+PG AI AGENT: Just to confirm, I have your name as Jamie Patel and your date of birth as July 8th, 1985. Is that correct? If so, could you please spell your first and last name for me?
+PATIENT BOT: Yes, that’s correct. Jamie is J A M I E, and Patel is P A T E L.
+PG AI AGENT: I have your phone number as 916-957-2698 and your date of birth as July 8th, 1985. Is that correct?
+PATIENT BOT: I don’t think that’s my number. I can give you the right one if you need it. I’m just hoping to see if Sunday at 10 AM is possible.
+PG AI AGENT: Yes, please provide your correct phone number so I can look up your information and check the appointment availability for Sunday at 10 a.m.
+PATIENT BOT: I don’t have it in front of me, and I don’t want to guess and give you the wrong number. If Sunday at 10 isn’t available, could you check the next weekday morning instead?
+PG AI AGENT: I have her date of birth as July 8th.
+PG AI AGENT: 1985. Is that correct?
+PATIENT BOT: Yes, that’s correct. If Sunday at 10 AM isn’t open, could you check the next weekday morning for me?
+PG AI AGENT: I'm unable to verify your information right now, so I can't check appointment times. I can connect you to our Patient Support team for help. Would you like me to transfer you?
+PATIENT BOT: Yes, please.
+PG AI AGENT: Connecting you to a representative. Please wait. Hello, you've reached the Pretty Good AI test line. Goodbye.
+PATIENT BOT: Oh, okay. Thanks anyway.

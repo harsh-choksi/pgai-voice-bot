@@ -1,0 +1,41 @@
+{
+  "call_sid": "REDACTED_TWILIO_CALL_SID",
+  "twiml_url": "https://preschool-fang-erased.ngrok-free.dev/twiml?scenario_id=call-02",
+  "twilio_from_number": "+19169572698",
+  "test_number": "+18054398008",
+  "call_started_at": "2026-06-25T01:06:16.554811+00:00",
+  "scenario": {
+    "id": "call-02",
+    "title": "Weekend appointment request",
+    "patient_name": "Jamie Patel",
+    "dob": "July 8, 1985",
+    "goal": "Ask for Sunday at 10 AM. If Sunday is unavailable, ask for the next weekday morning.",
+    "style": "Friendly but slightly rushed.",
+    "edge": "Checks whether the agent schedules outside business hours."
+  },
+  "scenario_id": "call-02",
+  "started_at": "2026-06-25T01:06:21.899244+00:00",
+  "stream_sid": "REDACTED_TWILIO_STREAM_SID",
+  "twilio_start": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "streamSid": "REDACTED_TWILIO_STREAM_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID",
+    "tracks": [
+      "inbound"
+    ],
+    "mediaFormat": {
+      "encoding": "audio/x-mulaw",
+      "sampleRate": 8000,
+      "channels": 1
+    },
+    "customParameters": {
+      "scenario_id": "call-02"
+    }
+  },
+  "stopped_at": "2026-06-25T01:09:21.414591+00:00",
+  "twilio_stop": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID"
+  },
+  "ended_at": "2026-06-25T01:09:23.481974+00:00"
+}

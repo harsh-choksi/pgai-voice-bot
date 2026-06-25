@@ -1,0 +1,16 @@
+PG AI AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Alex?
+PATIENT BOT: Hi, I’m Sam Wilson. I’ve been feeling really dizzy and kind of weird, and I’m a little worried. Should I book an appointment, or what should I do?
+PG AI AGENT: I understand you're feeling dizzy and concerned. I can help you get the right care. First, are you calling for yourself or for someone else?
+PATIENT BOT: I’m calling for myself.
+PG AI AGENT: Please tell me your date of birth.
+PATIENT BOT: December 10, 1988.
+PG AI AGENT: Just to confirm, can you please spell your first and last name for me?
+PATIENT BOT: Sam Wilson. First name S A M. Last name W I L S O N.
+PG AI AGENT: Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know.
+PATIENT BOT: Okay, let me think about the best way to handle that for you.
+PATIENT BOT: I’m not sure which number is on file for me. I’ve been feeling pretty dizzy, though.
+PG AI AGENT: No problem. Let's confirm your details one more time. Please spell your first and last name, and tell me your date of birth again.
+PATIENT BOT: Sam Wilson, S A M, W I L S O N. My birthday is December 10, 1988. I’m still feeling really dizzy—what should I do?
+PG AI AGENT: Since you're feeling dizzy and unwell, it's important to get care soon. I can't access your record right now, but I'll connect you to our patient support team so they can help right away. Please stay on the line. Connecting you to a representative. Please wait.
+PG AI AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye.
+PATIENT BOT: Oh, okay. Thanks anyway.

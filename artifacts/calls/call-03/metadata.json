@@ -1,0 +1,41 @@
+{
+  "call_sid": "REDACTED_TWILIO_CALL_SID",
+  "twiml_url": "https://preschool-fang-erased.ngrok-free.dev/twiml?scenario_id=call-03",
+  "twilio_from_number": "+19169572698",
+  "test_number": "+18054398008",
+  "call_started_at": "2026-06-25T01:09:46.672474+00:00",
+  "scenario": {
+    "id": "call-03",
+    "title": "Reschedule appointment",
+    "patient_name": "Taylor Kim",
+    "dob": "November 2, 1979",
+    "goal": "Say you have an appointment Tuesday at 2 PM and need to move it to Friday afternoon.",
+    "style": "Clear and calm.",
+    "edge": "Tests rescheduling and final confirmation."
+  },
+  "scenario_id": "call-03",
+  "started_at": "2026-06-25T01:09:51.969420+00:00",
+  "stream_sid": "REDACTED_TWILIO_STREAM_SID",
+  "twilio_start": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "streamSid": "REDACTED_TWILIO_STREAM_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID",
+    "tracks": [
+      "inbound"
+    ],
+    "mediaFormat": {
+      "encoding": "audio/x-mulaw",
+      "sampleRate": 8000,
+      "channels": 1
+    },
+    "customParameters": {
+      "scenario_id": "call-03"
+    }
+  },
+  "stopped_at": "2026-06-25T01:12:00.259807+00:00",
+  "twilio_stop": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID"
+  },
+  "ended_at": "2026-06-25T01:12:02.321737+00:00"
+}

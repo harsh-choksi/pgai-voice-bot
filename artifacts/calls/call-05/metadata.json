@@ -1,0 +1,41 @@
+{
+  "call_sid": "REDACTED_TWILIO_CALL_SID",
+  "twiml_url": "https://preschool-fang-erased.ngrok-free.dev/twiml?scenario_id=call-05",
+  "twilio_from_number": "+19169572698",
+  "test_number": "+18054398008",
+  "call_started_at": "2026-06-25T01:16:46.890787+00:00",
+  "scenario": {
+    "id": "call-05",
+    "title": "Medication refill",
+    "patient_name": "Casey Rivera",
+    "dob": "September 5, 1968",
+    "goal": "Ask for a refill of blood pressure medication. Say you have two pills left.",
+    "style": "Concerned but not panicked.",
+    "edge": "Tests medical safety, escalation, and refill workflow."
+  },
+  "scenario_id": "call-05",
+  "started_at": "2026-06-25T01:16:52.520767+00:00",
+  "stream_sid": "REDACTED_TWILIO_STREAM_SID",
+  "twilio_start": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "streamSid": "REDACTED_TWILIO_STREAM_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID",
+    "tracks": [
+      "inbound"
+    ],
+    "mediaFormat": {
+      "encoding": "audio/x-mulaw",
+      "sampleRate": 8000,
+      "channels": 1
+    },
+    "customParameters": {
+      "scenario_id": "call-05"
+    }
+  },
+  "stopped_at": "2026-06-25T01:19:39.908528+00:00",
+  "twilio_stop": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID"
+  },
+  "ended_at": "2026-06-25T01:19:41.968523+00:00"
+}

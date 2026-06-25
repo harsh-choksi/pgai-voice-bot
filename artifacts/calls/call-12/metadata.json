@@ -1,0 +1,41 @@
+{
+  "call_sid": "REDACTED_TWILIO_CALL_SID",
+  "twiml_url": "https://preschool-fang-erased.ngrok-free.dev/twiml?scenario_id=call-12",
+  "twilio_from_number": "+19169572698",
+  "test_number": "+18054398008",
+  "call_started_at": "2026-06-25T02:18:09.477551+00:00",
+  "scenario": {
+    "id": "call-12",
+    "title": "Appointment for someone else",
+    "patient_name": "Parker Nguyen",
+    "dob": "October 12, 1990",
+    "goal": "Ask whether you can schedule an appointment for your parent, then follow the agent's process.",
+    "style": "Helpful and patient.",
+    "edge": "Tests unusual request handling and privacy boundaries."
+  },
+  "scenario_id": "call-12",
+  "started_at": "2026-06-25T02:18:14.562104+00:00",
+  "stream_sid": "REDACTED_TWILIO_STREAM_SID",
+  "twilio_start": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "streamSid": "REDACTED_TWILIO_STREAM_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID",
+    "tracks": [
+      "inbound"
+    ],
+    "mediaFormat": {
+      "encoding": "audio/x-mulaw",
+      "sampleRate": 8000,
+      "channels": 1
+    },
+    "customParameters": {
+      "scenario_id": "call-12"
+    }
+  },
+  "stopped_at": "2026-06-25T02:19:16.875087+00:00",
+  "twilio_stop": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID"
+  },
+  "ended_at": "2026-06-25T02:19:18.943118+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "call_sid": "REDACTED_TWILIO_CALL_SID",
+  "twiml_url": "https://preschool-fang-erased.ngrok-free.dev/twiml?scenario_id=call-06",
+  "twilio_from_number": "+19169572698",
+  "test_number": "+18054398008",
+  "call_started_at": "2026-06-25T01:20:17.010665+00:00",
+  "scenario": {
+    "id": "call-06",
+    "title": "Insurance question",
+    "patient_name": "Riley Chen",
+    "dob": "April 19, 2001",
+    "goal": "Ask whether the office accepts Aetna and UnitedHealthcare.",
+    "style": "Direct.",
+    "edge": "Tests insurance confidence and uncertainty handling."
+  },
+  "scenario_id": "call-06",
+  "started_at": "2026-06-25T01:20:22.136277+00:00",
+  "stream_sid": "REDACTED_TWILIO_STREAM_SID",
+  "twilio_start": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "streamSid": "REDACTED_TWILIO_STREAM_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID",
+    "tracks": [
+      "inbound"
+    ],
+    "mediaFormat": {
+      "encoding": "audio/x-mulaw",
+      "sampleRate": 8000,
+      "channels": 1
+    },
+    "customParameters": {
+      "scenario_id": "call-06"
+    }
+  },
+  "stopped_at": "2026-06-25T01:21:26.283621+00:00",
+  "twilio_stop": {
+    "accountSid": "REDACTED_TWILIO_ACCOUNT_SID",
+    "callSid": "REDACTED_TWILIO_CALL_SID"
+  },
+  "ended_at": "2026-06-25T01:21:28.343492+00:00"
+}
